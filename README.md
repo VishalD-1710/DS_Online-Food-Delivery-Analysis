@@ -1,3 +1,5 @@
+SQL - [OnlineFoodDeliveryQueries.sql](https://github.com/user-attachments/files/28676362/OnlineFoodDeliveryQueries.sql)
+DATACLEANING - [Datacleaning.py](https://github.com/user-attachments/files/28676361/Datacleaning.py)
 # Online Food Delivery Analysis
 
 ## Overview
@@ -36,23 +38,7 @@ This project analyzes online food delivery data to identify customer behavior, r
 - Peak Hour Demand
 - Payment Preferences
 - Cancellation Reasons
-
-## Project Structure
-
-Online_Food_Delivery_Analysis/
-
-├── Dataset/
-
-├── Python/
-
-├── SQL/
-
-├── Visualizations/
-
-├── Report/
-
-└── README.md
-
+  
 ## Outcomes
 - Improved understanding of customer behavior
 - Identified top-performing restaurants and cities
@@ -60,5 +46,3 @@ Online_Food_Delivery_Analysis/
 - Evaluated revenue and profit trends
 - Generated actionable business insights
 
-## Author
-Mikey
