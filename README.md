@@ -10,8 +10,6 @@ This project analyzes online food delivery data to identify customer behavior, r
 ## Tools Used
 - Python
 - Pandas
-- NumPy
-- Matplotlib
 - MySQL
 - Power BI
 
